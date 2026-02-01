@@ -1,0 +1,22 @@
+[gd_scene load_steps=4 format=3 uid="uid://dp2p0qp017k35"]
+
+[ext_resource type="Script" path="res://traps/arrow_trap.gd" id="1_dmfb5"]
+[ext_resource type="Texture2D" uid="uid://cd2xefvvf1q8r" path="res://assets/traps/fire_trap.png" id="2_res38"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_5poj0"]
+size = Vector2(20.1875, 253.406)
+
+[node name="ArrowTrap" type="Area2D"]
+position = Vector2(11, 11)
+script = ExtResource("1_dmfb5")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(1, 119.297)
+shape = SubResource("RectangleShape2D_5poj0")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(0, -1)
+scale = Vector2(0.578571, 0.556452)
+texture = ExtResource("2_res38")
+region_enabled = true
+region_rect = Rect2(81.1584, 2.65009, 26.704, 26.704)
